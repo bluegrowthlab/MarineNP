@@ -1,5 +1,7 @@
 # MarineNP: A Comprehensive and Locally Deployable Database of Marine Natural Products
 
+For more information, please read the data note paper: [10.1080/14786419.2026.2769346](https://doi.org/10.1080/14786419.2026.2769346) ([accepted manuscript (PDF)](https://github.com/bluegrowthlab/MarineNP/blob/3fe0ed19f1c01ab8047a8aa7d2a546ccdff0f55a/public/public/manuscript-r6.pdf)).
+
 MarineNP is a powerful database application that provides access to comprehensive information about marine natural products. The application can be deployed locally and offers advanced search capabilities, detailed compound information, and interactive features.
 
 ## Features
