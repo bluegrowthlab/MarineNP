@@ -29,7 +29,7 @@
         },
         {
           "type": "tpl",
-          "tpl": "<div class=\"bg-gray-50 p-4 rounded-lg text-gray-700\">Liu, Z., Diopere, E., Li, Y., De Rijcke, M., Janssen, C. R., & Asselman, J. (2025). <em>MarineNP: A Comprehensive and Locally Deployable Database of Marine Natural Products</em>. Retrieved from <a href=\"https://marinenp.scicloud.eu/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary hover:text-primary-dark font-medium\">https://marinenp.scicloud.eu/</a></div>"
+          "tpl": "<div class=\"bg-gray-50 p-4 rounded-lg text-gray-700\">Liu, Z., Diopere, E., Janssen, C. R., & Asselman, J. (2026). MarineNP: a comprehensive and locally deployable database of marine natural products. <em>Natural Product Research</em>, 1–9. <a href=\"https://doi.org/10.1080/14786419.2026.2769346\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary hover:text-primary-dark font-medium\">https://doi.org/10.1080/14786419.2026.2769346</a></div>"
         },
         {
           "type": "divider"
